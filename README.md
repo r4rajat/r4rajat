@@ -7,7 +7,7 @@ Developer & Gopher
 I'm a software professional with around seven years of experience working in the tech industry, providing valuable contribution and solution to various industry problem sets
 
 * 🌍  I'm based in India
-* 🖥️  See my portfolio at [rgupta.dev](http://rgupta.dev)
+* 🖥️  See my portfolio at [rgupta.dev](http://r4rajat.com)
 * ✉️  You can contact me at [mahawargupta.rajat@gmail.com](mailto:mahawargupta.rajat@gmail.com)
 * 🚀  I'm currently working on [Kanister](http://github.com/kanisterio/kanister)
 * 🧠  I'm learning k8s-operators, robot-framework
