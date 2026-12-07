@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Developer & Gopher
 ------------------
 
-I'm a software professional with around four years of experience working in the tech industry, providing valuable contribution and solution to various industry problem sets
+I'm a software professional with around seven years of experience working in the tech industry, providing valuable contribution and solution to various industry problem sets
 
 * 🌍  I'm based in India
 * 🖥️  See my portfolio at [rgupta.dev](http://rgupta.dev)
